@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pocket arcade</title>
+<meta name="description" content="Small games for your phone. No ads, no sign-up.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@700;800&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}
+html,body{min-height:100%;margin:0}
+body{color-scheme:light;background:#ffcf4a;color:#08303a;font:700 17px/1.45 Nunito,system-ui,sans-serif;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+h1,h2{font-family:"Lilita One",Nunito,sans-serif;font-weight:400;line-height:1.05;margin:0}
+header{padding:26px 20px 20px}h1{font-size:clamp(36px,11vw,52px)}header p{margin:6px 0 0}
+main{flex:1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+a{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:345px;padding:20px;overflow:hidden;color:#fff3dc;text-decoration:none}
+a svg{position:absolute;inset:0;width:100%;height:auto;max-height:100%}
+a>div{position:relative}
+h2{font-size:40px}a p{margin:4px 0 14px;max-width:22em}
+.go{display:inline-block;background:#fff3dc;color:#08303a;border-radius:99px;padding:11px 26px;font-weight:800}
+.best{margin-left:12px}
+a:active .go{transform:translateY(2px)}
+a:focus-visible{outline:5px solid #08303a;outline-offset:-5px}
+</style></head><body>
+<header><h1>Pocket arcade</h1><p>Small games for your phone. No ads, no sign-up.</p></header>
+<main>
+<a href="moonhop/" style="background:#0f4a55">
+<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMin meet" aria-hidden="true">
+<defs><linearGradient id="n" x2="0" y2="1"><stop stop-color="#06222e"/><stop offset="1" stop-color="#0f5c62"/></linearGradient></defs>
+<path fill="url(#n)" d="M0 0h400v300H0z"/><g fill="#fff3dc" opacity=".6"><circle cx="40" cy="40" r="2"/><circle cx="120" cy="100" r="1.5"/><circle cx="190" cy="30" r="2"/><circle cx="370" cy="150" r="2"/><circle cx="30" cy="130" r="1.5"/><circle cx="350" cy="25" r="1.5"/></g>
+<circle cx="285" cy="92" r="76" fill="#fff3dc" fill-opacity=".1" stroke="#fff3dc" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 8"/>
+<circle cx="285" cy="92" r="44" fill="#ff8a5c"/><path d="M329 92a44 44 0 01-72 34 50 50 0 0058-66 44 44 0 0114 32z" fill="#d9573f"/>
+<circle cx="271" cy="88" r="9" fill="#fff"/><circle cx="299" cy="88" r="9" fill="#fff"/><circle cx="268" cy="89" r="5" fill="#08303a"/><circle cx="296" cy="89" r="5" fill="#08303a"/><path d="M277 105q8 8 16 0" fill="none" stroke="#08303a" stroke-width="3" stroke-linecap="round"/>
+<path d="M150 118Q196 112 216 60q8 14 2 26-22 34-68 32z" fill="#ff8a5c"/><circle cx="217" cy="64" r="13" fill="#ffcf4a"/><circle cx="217" cy="64" r="9" fill="#fffaf0"/><circle cx="215" cy="60" r="2" fill="#08303a"/><circle cx="222" cy="61" r="2" fill="#08303a"/></svg>
+<div><h2>Moonhop</h2><p>Tap to let go of one planet and swing into the next.</p><span class="go">Play</span><span class="best" data-k="moonhop.best"></span></div></a>
+<a href="tidepool/" style="background:#0f7d93">
+<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMin meet" aria-hidden="true">
+<defs><linearGradient id="w" x2="0" y2="1"><stop stop-color="#35bfc0"/><stop offset=".6" stop-color="#0d6c80"/></linearGradient></defs>
+<path fill="url(#w)" d="M0 0h400v300H0z"/><path fill="#ffd98a" d="M0 0h400v22q-25 12-50 0t-50 0-50 0-50 0-50 0-50 0-50 0-50 0z"/>
+<circle cx="290" cy="106" r="58" fill="#b45fd6"/><g fill="#8d3fb0"><circle cx="245" cy="143" r="16"/><circle cx="267" cy="158" r="16"/><circle cx="291" cy="163" r="16"/><circle cx="315" cy="158" r="16"/><circle cx="336" cy="143" r="16"/></g>
+<circle cx="271" cy="106" r="12" fill="#fff"/><circle cx="309" cy="106" r="12" fill="#fff"/><circle cx="271" cy="108" r="7" fill="#0b2f40"/><circle cx="309" cy="108" r="7" fill="#0b2f40"/><path d="M281 125q9 9 18 0" fill="none" stroke="#0b2f40" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M174 58l12 23 26 4-18 19 4 26-24-11-24 11 4-26-18-19 26-4z" fill="#ffc22e" stroke="#ffc22e" stroke-width="14" stroke-linejoin="round"/><circle cx="165" cy="94" r="4" fill="#0b2f40"/><circle cx="183" cy="94" r="4" fill="#0b2f40"/><path d="M169 103q5 5 10 0" fill="none" stroke="#0b2f40" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="78" cy="92" r="24" fill="#f6e9f7"/><circle cx="70" cy="94" r="3.5" fill="#0b2f40"/><circle cx="86" cy="94" r="3.5" fill="#0b2f40"/><path d="M74 101q4 4 8 0" fill="none" stroke="#0b2f40" stroke-width="2.5" stroke-linecap="round"/></svg>
+<div><h2>Tide Pool</h2><p>Drop sea creatures, match two and grow a whale.</p><span class="go">Play</span><span class="best" data-k="tide.best"></span></div></a>
+<a href="mangosmash/" style="background:#0b5a4c">
+<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMin meet" aria-hidden="true">
+<path fill="#0b5a4c" d="M0 0h400v300H0z"/><path fill="#c65f3c" d="M0 0h400v14q-100 14-200 0t-200 0z"/>
+<g fill="#2f8a4e"><path d="M40 60a34 34 0 1030-18l-4 32z"/><path d="M345 170a30 30 0 1026-14l-2 26z"/></g>
+<g fill="#4d9a35"><ellipse cx="253" cy="122" rx="14" ry="9"/><ellipse cx="337" cy="122" rx="14" ry="9"/></g><circle cx="295" cy="105" r="48" fill="#8bd84a"/>
+<g fill="#8bd84a"><circle cx="274" cy="68" r="18"/><circle cx="316" cy="68" r="18"/></g><g fill="#fff"><circle cx="274" cy="68" r="13"/><circle cx="316" cy="68" r="13"/></g><g fill="#06332c"><circle cx="269" cy="70" r="7.5"/><circle cx="311" cy="70" r="7.5"/></g><path d="M276 104q19 17 38 0" fill="none" stroke="#06332c" stroke-width="4" stroke-linecap="round"/>
+<g fill="#ffd24a" opacity=".35"><circle cx="205" cy="96" r="15"/><circle cx="188" cy="94" r="19"/></g><ellipse cx="160" cy="92" rx="30" ry="26" transform="rotate(25 160 92)" fill="#ff9a2e"/><path d="M186 104q-8 22-32 14 24-6 28-34 8 10 4 20z" fill="#ee4f3a"/><ellipse cx="172" cy="61" rx="13" ry="6" transform="rotate(-15 172 61)" fill="#5db866"/><ellipse cx="148" cy="82" rx="7" ry="4" transform="rotate(-40 148 82)" fill="#fff4d6" opacity=".7"/></svg>
+<div><h2>Mango Smash</h2><p>Pond hockey with frogs. Play the computer or a friend.</p><span class="go">Play</span><span class="best" data-k="mango.wins" data-w="Wins"></span></div></a>
+</main>
+<script>
+// Best scores are kept by each game in this browser
+for(const e of document.querySelectorAll('.best')){try{const n=+localStorage.getItem(e.dataset.k);if(n)e.textContent=(e.dataset.w||'Best')+' '+n}catch{}}
+</script></body></html>
