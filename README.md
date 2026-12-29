@@ -7,6 +7,7 @@ Small games that run in a phone or desktop browser. Plain HTML, CSS and JavaScri
 | [Moonhop](moonhop/) | Tap to let go of a planet and get caught by the next one. |
 | [Tide Pool](tidepool/) | Drop sea creatures. Two of the same kind merge into a bigger one. |
 | [Mango Smash](mangosmash/) | Pond hockey with frogs, for one or two players on the same screen. |
+| [Sock Cat](sockcat/) | Slide a cat across the floor, collect the socks and reach the basket. 60 rooms, then endless extras. |
 
 ## Run it
 
