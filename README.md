@@ -8,6 +8,7 @@ Small games that run in a phone or desktop browser. Plain HTML, CSS and JavaScri
 | [Tide Pool](tidepool/) | Drop sea creatures. Two of the same kind merge into a bigger one. |
 | [Mango Smash](mangosmash/) | Pond hockey with frogs, for one or two players on the same screen. |
 | [Sock Cat](sockcat/) | Slide a cat across the floor, collect the socks and reach the basket. 60 rooms, then endless extras. |
+| [Rust Rush](rustrush/) | 3D third-person robot shooter with waves, upgrades and bosses. |
 
 ## Run it
 
@@ -23,4 +24,4 @@ Open `index.html` in a browser.
 
 Put it in its own folder as `index.html`, then copy one of the `<a>` blocks in the main `index.html` and point it at the new folder.
 
-Best scores are saved in each player's own browser. The games load fonts from Google Fonts and fall back to system fonts when offline.
+Best scores are saved in each player's own browser. The games load fonts from Google Fonts and fall back to system fonts when offline. Rust Rush also loads three.js 0.149.0 from jsDelivr, so it needs a connection the first time.
